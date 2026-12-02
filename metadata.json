@@ -1,0 +1,8 @@
+{
+  "name": "Remix RELOKA — Pindahan \u0026 Angkut Barang Malang",
+  "description": "Platform layanan pindahan kost, apartemen, dan angkut barang on-demand untuk mahasiswa dan profesional muda di Malang, Jawa Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
